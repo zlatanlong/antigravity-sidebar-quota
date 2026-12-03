@@ -2,6 +2,21 @@
 
 一个面向 **Google Antigravity (`2.37.0+`)** 的轻量级独立插件：在主界面左侧边栏底部「设置」按钮正上方，常驻展示 **Gemini** 与 **Claude/GPT** 双模型池的 **5h / 周限额** 剩余额度。
 
+## 界面预览
+
+<table>
+  <tr>
+    <td width="60%" valign="top" align="center">
+      <img src="assets/preview-bar-popover.png" alt="双进度条模式与悬停详情浮窗" />
+      <p><b>双进度条模式与悬停详情浮窗</b><br/>显示 5h / 周限额余量、包含模型与精确重置倒计时</p>
+    </td>
+    <td width="40%" valign="top" align="center">
+      <img src="assets/preview-ring.png" alt="一键切换双圆环模式" />
+      <p><b>一键切换双圆环模式</b><br/>紧凑双环视图，自动跟随当前主题配色</p>
+    </td>
+  </tr>
+</table>
+
 ## 核心特性
 
 - **双模型池常驻看板**：直观显示 `Gemini` 与 `Claude/GPT` 两个配额池的 `5h` 与 `周限额` 百分比，绿 / 黄 / 红三级状态色。
