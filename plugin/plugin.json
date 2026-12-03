@@ -1,0 +1,10 @@
+{
+  "name": "sidebar-quota-card",
+  "display_name": "Sidebar Quota Card",
+  "displayName": "Sidebar Quota Card",
+  "version": "0.2.0",
+  "logo": "assets/logo.svg",
+  "description": "在左侧边栏「设置」上方常驻显示 Gemini 与 Claude/GPT 双模型池 5h/周额度进度条与双圆环（悬停查看重置倒计时，自动跟随浅色/深色主题）。",
+  "homepage": "https://github.com/zlatanlong/antigravity-sidebar-quota",
+  "repository": "https://github.com/zlatanlong/antigravity-sidebar-quota"
+}
